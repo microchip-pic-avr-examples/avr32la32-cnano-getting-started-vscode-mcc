@@ -1,0 +1,12 @@
+{
+    "configurations": [
+        {
+            "reference": "free",
+            "toolSerial": "MC020143104RYN000305"
+        },
+        {
+            "reference": "pro",
+            "toolSerial": "MC020143104RYN000305"
+        }
+    ]
+}

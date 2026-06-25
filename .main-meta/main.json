@@ -1,0 +1,62 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.vscode.project.avr32la32-cnano-getting-started-vscode-mcc",
+        "version": "1.0.0",
+        "displayName": " Getting Started With the AVR32LA32 Microcontroller Using the Curiosity Nano Board and MCC Melody",
+        "projectName": "avr32la32-cnano-getting-started-vscode-mcc",
+        "shortDescription": "Get started with AVR LA MCU family using Microchip tools and AVR32LA32 Curiosity Nano. Using the on-board mechanical switch, select the rate at which on-board LED blinks between the two supported options.",
+        "ide": [
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.5"
+            },
+            {
+                "name": "MPLAB X",
+                "semverRange": ">=6.30.0"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": "^3.10.0"
+            }
+        ],
+        "dfp": {
+            "name": "AVR-Lx_DFP",
+            "semverRange": "^1.3.46"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=5.7.0"
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "AVR32LA32",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Prasanna Mahendravada",
+        "peripherals": ["UART","TCB"],
+        "keywords": ["Curiosity Nano","MCC"],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}

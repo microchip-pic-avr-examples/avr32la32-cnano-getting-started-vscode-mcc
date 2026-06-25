@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/GettingStarted_With_AVR32LA/avr32la32-cnano-getting-started-vscode-mcc/avr32la_cnano_getting_started/_build/avr32la_cnano_getting_started/free/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

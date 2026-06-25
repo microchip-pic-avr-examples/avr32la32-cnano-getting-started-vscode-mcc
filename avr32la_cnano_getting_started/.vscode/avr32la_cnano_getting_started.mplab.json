@@ -1,0 +1,126 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "free",
+            "id": "",
+            "device": "AVR32LA32",
+            "imagePath": "./out/avr32la_cnano_getting_started/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PKOB nano",
+            "packs": [
+                {
+                    "name": "AVR-Lx_DFP",
+                    "version": "1.3.46",
+                    "vendor": "Microchip"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC8",
+            "userVariables": "default-uservariables"
+        },
+        {
+            "name": "pro",
+            "id": "",
+            "device": "AVR32LA32",
+            "imageType": "application",
+            "imagePath": "./out/avr32la_cnano_getting_started/pro.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PKOB nano",
+            "packs": [
+                {
+                    "name": "AVR-Lx_DFP",
+                    "version": "1.3.46",
+                    "vendor": "Microchip"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "pro_toolchain"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-uservariables",
+            "type": "uservariables",
+            "properties": {}
+        },
+        {
+            "name": "default-XC8",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1",
+                "HI-TECH-COMP.optimization-level": "-O0"
+            }
+        },
+        {
+            "name": "pro_toolchain",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1",
+                "HI-TECH-COMP.optimization-level": "-Os"
+            }
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {}
+        },
+        {
+            "name": "pro_tool",
+            "type": "tool",
+            "properties": {}
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "My_MCC_Config/mcc_generated_files/system/src/interrupt.c",
+                "My_MCC_Config/mcc_generated_files/system/src/clock.c",
+                "My_MCC_Config/mcc_generated_files/system/src/system.c",
+                "My_MCC_Config/mcc_generated_files/system/src/config_bits.c",
+                "My_MCC_Config/mcc_generated_files/system/src/protected_io.S",
+                "My_MCC_Config/main.c",
+                "My_MCC_Config/mcc_generated_files/system/src/pins.c",
+                "My_MCC_Config/mcc_generated_files/uart/src/usart0.c",
+                "My_MCC_Config/mcc_generated_files/timer/src/tcb0.c"
+            ]
+        },
+        {
+            "name": "pro_files",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "My_MCC_Config/mcc_generated_files/system/src/interrupt.c",
+                "My_MCC_Config/mcc_generated_files/system/src/clock.c",
+                "My_MCC_Config/mcc_generated_files/system/src/system.c",
+                "My_MCC_Config/mcc_generated_files/system/src/config_bits.c",
+                "My_MCC_Config/mcc_generated_files/system/src/protected_io.S",
+                "My_MCC_Config/main.c",
+                "My_MCC_Config/mcc_generated_files/system/src/pins.c",
+                "My_MCC_Config/mcc_generated_files/uart/src/usart0.c",
+                "My_MCC_Config/mcc_generated_files/timer/src/tcb0.c"
+            ]
+        }
+    ]
+}
